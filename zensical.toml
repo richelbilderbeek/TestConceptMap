@@ -2,7 +2,7 @@
 site_name = "TestConceptMap"
 site_url = "https://richelbilderbeek.github.io/TestConceptMap/"
 repo_url = "https://github.com/richelbilderbeek/TestConceptMap"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
